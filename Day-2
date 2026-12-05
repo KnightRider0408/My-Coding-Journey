@@ -6,5 +6,5 @@ Topic:- Introduction to Flow chart and Pseudo Code.
 Flowcharts: A visual representation of an algorithm, using different shapes like ovals (start/end), rectangles (process), diamonds (decisions), and arrows (flow direction).
 Pseudocode: A textual representation of an algorithm using plain language, focusing on logic without specific syntax. It's used to plan and communicate algorithms before coding.
 Differences and when to use flowcharts vs. pseudocode in algorithm design.
-
+Flow chart involves the set of the sequence to steps to solve the problem.
 FLowchart and Pseudo code helps to understand the problem and get the step-by-step solution of the problems.
